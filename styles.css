@@ -219,3 +219,34 @@ button{font:inherit}
   html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
   .reveal-ready [data-reveal]{opacity:1;transform:none}
 }
+/* Legacy legal-page components, restyled to match the KUW portal */
+.topbar{height:84px;padding:0 6.5%;display:flex;align-items:center;justify-content:space-between;position:relative;z-index:10;border-bottom:1px solid var(--line);background:#090d09}
+.topbar .brand{display:flex;align-items:center;gap:12px;min-width:0}
+.topbar .brand b{font:900 39px/.8 var(--display);letter-spacing:-2px}
+.topbar .brand b span{color:var(--gold)}
+.topbar .brand small{font-size:7px;line-height:1.5;letter-spacing:1.7px;font-weight:800;color:#b9c0b3}
+.topbar .discord{padding:14px 17px;border:1px solid rgba(230,189,83,.65);font-size:8px;letter-spacing:1.3px;font-weight:800;color:var(--text)}
+.legal{max-width:920px;margin:0 auto;padding:90px 40px 110px}
+.legal .kicker{font-size:9px;letter-spacing:2px;font-weight:800;color:var(--gold)}
+.legal h1{font:900 clamp(58px,7vw,92px)/.9 var(--display);letter-spacing:-1px;margin:18px 0 15px}
+.legal h1 em{font-style:normal;color:var(--gold)}
+.legal .updated{font-size:9px;letter-spacing:1px;color:#929c8c;margin:0 0 58px}
+.legal h2{font:800 27px var(--display);letter-spacing:.5px;margin:35px 0 9px;color:#f0f1e9}
+.legal p{max-width:780px;color:#aab3a4;font-size:12px;line-height:2}
+.legal p a{color:var(--gold);text-decoration:underline}
+.legal .under{display:inline-block;margin-top:32px;color:var(--gold);font-size:8px;font-weight:800;letter-spacing:1.4px}
+body>footer:not(.site-footer){min-height:95px;padding:24px 6.5%;display:flex;align-items:center;justify-content:space-between;gap:20px;border-top:1px solid var(--line);background:#080b08}
+body>footer:not(.site-footer) .footbrand{font:900 34px var(--display)}
+body>footer:not(.site-footer) .footbrand span{color:var(--gold)}
+body>footer:not(.site-footer) p,body>footer:not(.site-footer) div a{font-size:7px;letter-spacing:1px;color:#879084;font-weight:800}
+body>footer:not(.site-footer) div{display:flex;gap:20px;flex-wrap:wrap}
+body>footer:not(.site-footer) div a:hover{color:var(--gold)}
+@media(max-width:620px){
+  .topbar{height:76px;padding:0 5%}
+  .topbar .brand b{font-size:35px}
+  .topbar .brand small{font-size:6px}
+  .topbar .discord{padding:11px 10px;font-size:7px}
+  .legal{padding:65px 7% 80px}
+  .legal h1{font-size:56px}
+  body>footer:not(.site-footer){align-items:flex-start;flex-direction:column;padding:26px 6%}
+}
